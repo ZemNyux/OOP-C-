@@ -1,5 +1,6 @@
 ﻿#include <iostream>
 #include <string>
+#include <algorithm> // для std::max
 using namespace std;
 
 class Car {
@@ -297,4 +298,3 @@ int main() {
 
     return 0;
 }
-x
